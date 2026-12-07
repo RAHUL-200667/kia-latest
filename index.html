@@ -5,10 +5,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>KIA Investments | Build Wealth With Confidence</title>
-
     <link rel="stylesheet" href="style.css">
+
+    <!-- PARTNERS SECTION STYLING -->
+    <style>
+        .partners {
+            padding: 80px 0;
+            background: #f7f9fc;
+            text-align: center;
+        }
+
+        .partners .section-heading {
+            margin-bottom: 40px;
+        }
+
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .partner-card {
+            background: #ffffff;
+            min-height: 125px;
+            padding: 25px 15px;
+            border-radius: 12px;
+            border: 1px solid #e5eaf2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s ease;
+        }
+
+        .partner-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+        }
+
+        .partner-logo {
+            font-size: 21px;
+            font-weight: 800;
+            letter-spacing: 0.3px;
+            color: #173b68;
+            line-height: 1.4;
+        }
+
+        .partner-logo small {
+            display: block;
+            font-size: 11px;
+            letter-spacing: 2px;
+            font-weight: 600;
+            color: #66758a;
+            margin-top: 5px;
+        }
+
+        .partner-hdfc {
+            color: #00529b;
+        }
+
+        .partner-icici {
+            color: #b52632;
+        }
+
+        .partner-birla {
+            color: #772583;
+        }
+
+        .partner-axis {
+            color: #841b32;
+        }
+
+        .partner-mirae {
+            color: #006e9c;
+        }
+
+        .partner-ppfas {
+            color: #24704d;
+        }
+
+        @media (max-width: 768px) {
+            .partners-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .partners-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .partners {
+                padding: 55px 15px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -30,6 +121,7 @@
                 <a href="#faq">FAQ</a>
                 <a href="#contact">Contact</a>
                 <a href="#">Portfolio</a>
+                <a href="#partners">Our Partners</a>
             </nav>
 
             <a href="#contact" class="nav-btn">
@@ -39,10 +131,8 @@
         </div>
     </header>
 
-
     <!-- HERO SECTION -->
     <section class="hero" id="home">
-
         <div class="container hero-content">
 
             <div class="hero-text">
@@ -85,7 +175,7 @@
                 </div>
 
                 <div class="amount">
-                    ₹12,50,000
+                    ₹1.10cr +
                 </div>
 
                 <p class="muted">
@@ -110,9 +200,7 @@
             </div>
 
         </div>
-
     </section>
-
 
     <!-- TRUST SECTION -->
     <section class="trust">
@@ -167,6 +255,82 @@
 
     </section>
 
+    <!-- OUR PARTNERS SECTION -->
+    <section class="partners" id="partners">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="tag">OUR PARTNERS</span>
+
+                <h2>
+                    Trusted Mutual Fund
+                    <span>Names.</span>
+                </h2>
+
+                <p>
+                    Explore mutual fund brands featured by
+                    KIA Investments.
+                </p>
+
+            </div>
+
+            <div class="partners-grid">
+
+                <!-- HDFC -->
+                <div class="partner-card">
+                    <div class="partner-logo partner-hdfc">
+                        HDFC
+                        <small>MUTUAL FUND</small>
+                    </div>
+                </div>
+
+                <!-- ICICI PRUDENTIAL -->
+                <div class="partner-card">
+                    <div class="partner-logo partner-icici">
+                        ICICI PRUDENTIAL
+                        <small>MUTUAL FUND</small>
+                    </div>
+                </div>
+
+                <!-- ADITYA BIRLA -->
+                <div class="partner-card">
+                    <div class="partner-logo partner-birla">
+                        ADITYA BIRLA
+                        <small>MUTUAL FUND</small>
+                    </div>
+                </div>
+
+                <!-- AXIS -->
+                <div class="partner-card">
+                    <div class="partner-logo partner-axis">
+                        AXIS
+                        <small>MUTUAL FUND</small>
+                    </div>
+                </div>
+
+                <!-- MIRAE ASSET -->
+                <div class="partner-card">
+                    <div class="partner-logo partner-mirae">
+                        MIRAE ASSET
+                        <small>MUTUAL FUND</small>
+                    </div>
+                </div>
+
+                <!-- PPFAS -->
+                <div class="partner-card">
+                    <div class="partner-logo partner-ppfas">
+                        PPFAS
+                        <small>MUTUAL FUND</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
 
     <!-- ABOUT SECTION -->
     <section class="about" id="about">
@@ -192,32 +356,94 @@
                     ABOUT KIA INVESTMENTS
                 </span>
 
-                <h2>
-                    Your Investment Journey,
-                    <span>Made Simpler.</span>
-                </h2>
+                <h2>Sonu Kumar</h2>
+
+                <h3>Founder – KIA Investments</h3>
 
                 <p>
-                    We believe investing should be understandable,
-                    structured and aligned with your financial goals.
+                    <strong>
+                        AMFI-Registered Mutual Fund Distributor |
+                        ARN-233349
+                    </strong>
                 </p>
 
                 <p>
-                    Our approach combines research, technology and
-                    personalized guidance to help investors make
-                    informed decisions.
+                    Sonu Kumar is the Founder of KIA Investments,
+                    an investment-focused firm built on the belief
+                    that financial well-being begins with informed
+                    decisions, disciplined investing and the right
+                    guidance.
                 </p>
 
-                <a href="#" class="text-btn">
-                    Learn More →
-                </a>
+                <p>
+                    With professional experience across private
+                    markets, investment research, private equity,
+                    venture capital and mutual fund analysis, Sonu
+                    brings a research-oriented perspective to the
+                    way he approaches investments. His experience
+                    in evaluating investment opportunities,
+                    analysing financial performance, understanding
+                    risk and assessing long-term growth potential
+                    has shaped his approach towards helping
+                    individuals make more informed financial
+                    decisions.
+                </p>
+
+                <p>
+                    At KIA Investments, his vision is to make
+                    investment planning more accessible, transparent
+                    and goal-oriented. He believes that investing
+                    should not be driven merely by market trends
+                    or short-term returns, but by a clear
+                    understanding of an individual's financial
+                    objectives, investment horizon, risk appetite
+                    and future aspirations.
+                </p>
+
+                <p>
+                    Under his leadership, KIA Investments focuses
+                    on helping individuals and families navigate
+                    mutual fund investments through systematic
+                    investment plans (SIPs), lump-sum investments,
+                    portfolio selection and goal-based investment
+                    approaches. Whether the objective is securing
+                    a child's future, building long-term wealth,
+                    planning for retirement or achieving important
+                    life milestones, his emphasis remains on
+                    creating an investment approach aligned with
+                    each client's needs.
+                </p>
+
+                <p>
+                    Sonu strongly believes that financial planning
+                    is not a one-time activity but a continuous
+                    journey that requires discipline, regular
+                    monitoring and meaningful investor engagement.
+                    He places particular importance on investor
+                    education, ensuring that clients understand
+                    not just where they invest, but also why
+                    they invest.
+                </p>
+
+                <p>
+                    Through KIA Investments, he aspires to build
+                    lasting relationships founded on trust,
+                    transparency and personalised attention,
+                    helping individuals move closer to their
+                    financial aspirations with greater confidence.
+                </p>
+
+                <p>
+                    <strong>His philosophy is simple:</strong>
+                    Start with a goal, invest with discipline
+                    and stay committed to the journey.
+                </p>
 
             </div>
 
         </div>
 
     </section>
-
 
     <!-- SERVICES SECTION -->
     <section class="services" id="services">
@@ -288,7 +514,6 @@
 
     </section>
 
-
     <!-- HOW IT WORKS -->
     <section class="process" id="process">
 
@@ -349,7 +574,6 @@
 
     </section>
 
-
     <!-- TECHNOLOGY AND RESEARCH -->
     <section class="technology">
 
@@ -397,7 +621,6 @@
 
     </section>
 
-
     <!-- FAQ SECTION -->
     <section class="faq" id="faq">
 
@@ -417,10 +640,7 @@
             <div class="faq-list">
 
                 <details>
-                    <summary>
-                        How can I start investing?
-                    </summary>
-
+                    <summary>How can I start investing?</summary>
                     <p>
                         You can start by understanding your
                         financial goals and discussing your
@@ -430,10 +650,7 @@
                 </details>
 
                 <details>
-                    <summary>
-                        What is an SIP?
-                    </summary>
-
+                    <summary>What is an SIP?</summary>
                     <p>
                         SIP stands for Systematic Investment Plan.
                         It allows an investor to invest a fixed
@@ -442,10 +659,7 @@
                 </details>
 
                 <details>
-                    <summary>
-                        Do I need a Demat account?
-                    </summary>
-
+                    <summary>Do I need a Demat account?</summary>
                     <p>
                         Requirements depend on the investment
                         product and platform being used.
@@ -453,10 +667,7 @@
                 </details>
 
                 <details>
-                    <summary>
-                        Can I monitor my investments?
-                    </summary>
-
+                    <summary>Can I monitor my investments?</summary>
                     <p>
                         Investment portfolios can be reviewed
                         periodically to understand performance,
@@ -469,7 +680,6 @@
         </div>
 
     </section>
-
 
     <!-- CONTACT AND ENQUIRY SECTION -->
     <section class="contact" id="contact">
@@ -492,11 +702,9 @@
 
                 <div class="contact-info">
 
-                    <p>
-                        📧 sujayg222@gmail.com
-                    </p>
+                    <p>📧 tsonu.mutualfund@gmail.com</p>
 
-                    <p>📞 +91 9958309641</p>
+                    <p>📞 +91 9354420359</p>
 
                     <p>📍 India</p>
 
@@ -504,11 +712,9 @@
 
             </div>
 
-
             <!-- ENQUIRY FORM -->
             <form class="contact-form" id="enquiryForm">
 
-                <!-- CUSTOMER NAME -->
                 <input
                     type="text"
                     id="customerName"
@@ -518,7 +724,6 @@
                     required
                 >
 
-                <!-- CUSTOMER EMAIL -->
                 <input
                     type="email"
                     id="customerEmail"
@@ -527,7 +732,6 @@
                     required
                 >
 
-                <!-- CUSTOMER PHONE -->
                 <input
                     type="tel"
                     id="customerPhone"
@@ -535,7 +739,6 @@
                     autocomplete="tel"
                 >
 
-                <!-- INVESTMENT GOAL -->
                 <select id="investmentGoal" required>
 
                     <option value="" selected disabled>
@@ -558,13 +761,10 @@
                         Portfolio Review
                     </option>
 
-                    <option value="Other">
-                        Other
-                    </option>
+                    <option value="Other">Other</option>
 
                 </select>
 
-                <!-- CUSTOMER QUERY -->
                 <textarea
                     id="customerQuery"
                     rows="5"
@@ -581,7 +781,6 @@
         </div>
 
     </section>
-
 
     <!-- FOOTER -->
     <footer>
@@ -609,6 +808,7 @@
                 <a href="#about">About</a>
                 <a href="#services">Services</a>
                 <a href="#process">How It Works</a>
+                <a href="#partners">Our Partners</a>
                 <a href="#contact">Contact</a>
 
             </div>
@@ -642,7 +842,6 @@
 
     </footer>
 
-
     <!-- EMAIL ENQUIRY JAVASCRIPT -->
     <script>
 
@@ -666,37 +865,22 @@
                 const query =
                     document.getElementById("customerQuery").value.trim();
 
-
-                // Email subject
                 const subject =
                     "New KIA Investments Website Enquiry";
 
-
-                // Email body
                 const body =
                     "NEW CUSTOMER ENQUIRY\n\n" +
-
                     "Customer Name: " + name + "\n" +
-
                     "Customer Email: " + email + "\n" +
-
                     "Phone Number: " + phone + "\n" +
-
                     "Investment Goal: " + goal + "\n\n" +
-
                     "Customer Query:\n" + query;
 
-
-                // Create mailto URL
                 const mailtoURL =
                     "mailto:tsonu.mutualfund@gmail.com" +
-
                     "?subject=" + encodeURIComponent(subject) +
-
                     "&body=" + encodeURIComponent(body);
 
-
-                // Open default email application
                 window.location.href = mailtoURL;
 
             });
